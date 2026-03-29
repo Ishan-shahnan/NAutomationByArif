@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="colorPrimary">#6C63FF</color>
+    <color name="colorPrimaryDark">#5A52E0</color>
+    <color name="colorAccent">#7C74FF</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#0D0D1A</color>
+    <color name="surfaceDark">#1A1A2E</color>
+    <color name="surfaceLight">#252542</color>
+    <color name="surfaceCard">#16213E</color>
+
+    <!-- Text Colors -->
+    <color name="textPrimary">#F0F0F5</color>
+    <color name="textSecondary">#8888AA</color>
+    <color name="textHint">#555577</color>
+
+    <!-- Call Type Colors -->
+    <color name="callIncoming">#4CAF50</color>
+    <color name="callOutgoing">#42A5F5</color>
+    <color name="callMissed">#FF5252</color>
+    <color name="callRejected">#FF9800</color>
+
+    <!-- UI Elements -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider">#2A2A44</color>
+    <color name="ripple">#336C63FF</color>
+    <color name="inputStroke">#333355</color>
+    <color name="deleteRed">#FF5252</color>
+    <color name="circleIconBg">#252550</color>
+
+    <!-- Status Bar -->
+    <color name="statusBar">#0A0A15</color>
+</resources>

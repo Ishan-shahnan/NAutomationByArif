@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Phone icon centered in the adaptive icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42.54,41C42.6,41.89 42.75,42.76 42.99,43.59l1.2,-1.2c-0.09,-0.46 -0.16,-0.93 -0.19,-1.4H44M52.4,53.02c0.85,0.24 1.72,0.39 2.6,0.45v1.49c-1.39,-0.09 -2.74,-0.38 -4.01,-0.85l1.41,-1.09M43.5,39H40c-0.55,0 -1,0.45 -1,1c0,9.39 7.61,17 17,17c0.55,0 1,-0.45 1,-1v-3.49c0,-0.55 -0.45,-1 -1,-1c-1.24,0 -2.45,-0.2 -3.57,-0.57c-0.1,-0.04 -0.21,-0.05 -0.31,-0.05c-0.26,0 -0.51,0.1 -0.71,0.29l-2.2,2.2c-2.83,-1.45 -5.15,-3.76 -6.59,-6.59l2.2,-2.2c0.28,-0.28 0.36,-0.67 0.25,-1.02C44.7,42.45 44.5,41.25 44.5,40c0,-0.55 -0.45,-1 -1,-1z" />
+    <!-- Pencil edit icon overlay -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59.06,46.88l2.12,2.12L51.94,58.24H49.82V56.12L59.06,46.88zM62.24,43.82c-0.22,-0.22 -0.58,-0.22 -0.8,0l-1.04,1.04l2.12,2.12l1.04,-1.04c0.22,-0.22 0.22,-0.58 0,-0.8L62.24,43.82z" />
+</vector>
